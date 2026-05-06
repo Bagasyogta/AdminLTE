@@ -1,0 +1,107 @@
+body {
+  padding-top: 7rem;
+  padding-bottom: 8rem;
+  background-color: #191c1f;
+}
+
+#data,
+#tambah {
+  width: 100%;
+}
+
+#data{
+  margin-right: 10rem;
+}
+
+.dark {
+  background-color: #191c1f;
+}
+
+.padd{
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+.card{
+  width: 600px;
+  height: 40vh;
+}
+.padbut {
+  padding-top: 2rem;
+}
+
+/* Responsive wrapper untuk konten */
+.container-content {
+  padding-left: 3rem;
+  padding-right: 3rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .container-content {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+  .padd{
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 6rem;
+    padding-bottom: 9rem;
+  }
+
+  .container-content {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .btn {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  h2 {
+    font-size: 1.3rem !important;
+  }
+  .padd{
+  margin-left: 0rem;
+  margin-right: 0rem;
+}
+}
+
+@media (max-width: 480px) {
+  body {
+    padding-top: 5.5rem;
+    padding-bottom: 10rem;
+  }
+
+  .container-content {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .table {
+    font-size: 0.75rem;
+  }
+
+  .btn {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+  }
+
+  td,
+  th {
+    padding: 0.35rem;
+  }
+  .padd{
+  margin-left: 0rem;
+  margin-right: 0rem;
+}
+}
